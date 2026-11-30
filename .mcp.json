@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "n4p": {
+      "type": "http",
+      "url": "https://ch.n4p.com/mcp"
+    }
+  }
+}

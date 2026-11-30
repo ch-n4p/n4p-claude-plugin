@@ -1,0 +1,19 @@
+{
+  "name": "n4p-business-facts",
+  "version": "1.0.0",
+  "description": "Objective business facts for Switzerland with source and confidence, from the n4p index.",
+  "author": {
+    "name": "n4p",
+    "email": "ops@n4p.com",
+    "url": "https://ch.n4p.com/"
+  },
+  "homepage": "https://ch.n4p.com/",
+  "license": "MIT",
+  "keywords": [
+    "switzerland",
+    "business data",
+    "opening hours",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://ch.n4p.com/privacy"
+}

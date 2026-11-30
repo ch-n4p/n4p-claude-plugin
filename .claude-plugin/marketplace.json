@@ -1,0 +1,18 @@
+{
+  "$schema": "https://claude.com/schemas/marketplace.json",
+  "name": "n4p",
+  "description": "n4p plugins for Claude: objective Swiss business facts with source and confidence.",
+  "owner": {
+    "name": "n4p",
+    "email": "ops@n4p.com",
+    "url": "https://ch.n4p.com/"
+  },
+  "plugins": [
+    {
+      "name": "n4p-business-facts",
+      "source": "./",
+      "description": "Read-only access to the n4p Swiss business index.",
+      "version": "1.0.0"
+    }
+  ]
+}
