@@ -62,6 +62,12 @@ established it, when it was verified and one of three confidence levels:
   per language; `service_area` says where a business serves customers away from its address.
 - Prices in a menu are integer minor units: `1250` means `12.50` in the menu's
   currency. Check `menu_stale` before quoting a price.
+- When you list businesses, link each name to the record's `url` and offer its
+  `map_url` and `directions_url` (each location in `locations` has its own). Use
+  these links exactly as returned. Never build a map or directions link from
+  coordinates, an address or a `business_id`. When `directions_url` is absent,
+  the place is a registered seat, an office or only roughly located, and should
+  not be navigated to.
 - The index covers Switzerland. Do not present a Swiss record as a global one.
 - n4p is not an official register extract and has no legal effect. For a decision
   that requires an official confirmation, say which source is authoritative.

@@ -1,6 +1,6 @@
 {
   "name": "n4p-business-facts",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Objective business facts for Switzerland with source and confidence, from the n4p index.",
   "author": {
     "name": "n4p",
